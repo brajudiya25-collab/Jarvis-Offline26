@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">J.A.R.V.I.S</string>
+    <string name="status_idle">STANDING BY</string>
+    <string name="status_listening">LISTENING…</string>
+    <string name="status_thinking">PROCESSING…</string>
+    <string name="status_speaking">SPEAKING…</string>
+    <string name="btn_mic">TAP TO SPEAK</string>
+    <string name="btn_settings">CONTROL BOX</string>
+    <string name="btn_stop_all">STOP ALL</string>
+    <string name="pin_title">SECURITY VAULT</string>
+    <string name="pin_hint">Enter 4-digit PIN</string>
+    <string name="btn_speak_pin">SPEAK PIN</string>
+    <string name="btn_submit_pin">UNLOCK</string>
+    <string name="pin_locked_message">Too many attempts. Locked for 30 seconds.</string>
+    <string name="default_wake_name">Jarvis</string>
+    <string name="default_user_title">Boss</string>
+</resources>

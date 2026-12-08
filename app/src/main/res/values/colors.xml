@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jarvis_bg">#05080D</color>
+    <color name="jarvis_bg_panel">#0A1016</color>
+    <color name="arc_core_idle">#1FB6FF</color>
+    <color name="arc_core_listening">#00E5FF</color>
+    <color name="arc_core_thinking">#FFC400</color>
+    <color name="arc_core_speaking">#39FF88</color>
+    <color name="arc_ring">#123244</color>
+    <color name="jarvis_text_primary">#E6F7FF</color>
+    <color name="jarvis_text_secondary">#7FA7B8</color>
+    <color name="jarvis_accent">#00E5FF</color>
+    <color name="jarvis_danger">#FF3B4E</color>
+    <color name="jarvis_button_bg">#0F1D26</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

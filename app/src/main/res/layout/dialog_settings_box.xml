@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/jarvis_bg_panel"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CONTROL BOX"
+        android:textColor="@color/jarvis_accent"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/editWakeName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Wake name (e.g. Jarvis)"
+        android:textColor="@color/jarvis_text_primary"
+        android:textColorHint="@color/jarvis_text_secondary" />
+
+    <EditText
+        android:id="@+id/editUserTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Address title (Boss / Sir / Bhai / name)"
+        android:textColor="@color/jarvis_text_primary"
+        android:textColorHint="@color/jarvis_text_secondary" />
+
+    <Spinner
+        android:id="@+id/spinnerLanguage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <Spinner
+        android:id="@+id/spinnerVoiceMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkBackgroundGuard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable background call guard"
+        android:textColor="@color/jarvis_text_primary" />
+
+    <EditText
+        android:id="@+id/editAiEndpoint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="AI worker endpoint URL"
+        android:textColor="@color/jarvis_text_primary"
+        android:textColorHint="@color/jarvis_text_secondary" />
+
+    <EditText
+        android:id="@+id/editAiApiKey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="AI worker API key"
+        android:inputType="textPassword"
+        android:textColor="@color/jarvis_text_primary"
+        android:textColorHint="@color/jarvis_text_secondary" />
+
+    <EditText
+        android:id="@+id/editAiModel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="AI model name"
+        android:textColor="@color/jarvis_text_primary"
+        android:textColorHint="@color/jarvis_text_secondary" />
+
+    <EditText
+        android:id="@+id/editNewPin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="New PIN (optional)"
+        android:inputType="numberPassword"
+        android:maxLength="8"
+        android:textColor="@color/jarvis_text_primary"
+        android:textColorHint="@color/jarvis_text_secondary" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveChanges"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:backgroundTint="@color/jarvis_accent"
+            android:text="SAVE CHANGES"
+            android:textColor="@color/black" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="@color/jarvis_button_bg"
+            android:text="CANCEL"
+            android:textColor="@color/jarvis_text_primary" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStopAllCommands"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/jarvis_danger"
+        android:text="STOP ALL COMMANDS"
+        android:textColor="@color/white" />
+
+</LinearLayout>
+</ScrollView>
